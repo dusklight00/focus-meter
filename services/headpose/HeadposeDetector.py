@@ -9,7 +9,7 @@ from PIL import Image
 from utils.camera_normalize import drawAxis
 
 
-class HeadPoseDetector:
+class HeadposeDetector:
     def __init__(self):
         self.face_cascade = cv2.CascadeClassifier("lbpcascade_frontalface_improved.xml")
         self.pose_estimator = Network(bin_train=False)
@@ -93,16 +93,17 @@ class HeadPoseDetector:
         headposes = [headpose.item() for headpose in headposes[0]]
         return headposes, image
 
-capture = cv2.VideoCapture(0)
 
-while True:
+# capture = cv2.VideoCapture(0)
 
-frame = cv2.imread("sample.png")
-headpose_detector = HeadPoseDetector()
+# while True:
 
-headposes, marked_image = headpose_detector.detect_headpose(frame)
-print(headposes)
+#     frame = cv2.imread("sample.png")
+#     headpose_detector = HeadPoseDetector()
 
-cv2.imshow("frame", marked_image)
-cv2.waitKey(0)
-cv2.destroyAllWindows()
+#     headposes, marked_image = headpose_detector.detect_headpose(frame)
+#     print(headposes)
+
+#     cv2.imshow("frame", marked_image)
+#     cv2.waitKey(0)
+#     cv2.destroyAllWindows()
