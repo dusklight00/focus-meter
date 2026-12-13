@@ -1,0 +1,392 @@
+{
+  "CLAUDE.md": {
+    "mtime": 1797156587.703541,
+    "seen": 1797156594.6316597,
+    "ast_hash": "bd3af52c1329b8758edfa11a1379ff65",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797157247.297946,
+    "seen": 1797157258.2239106,
+    "ast_hash": "87d800487791b6d754475d7fecf01a7e",
+    "semantic_hash": ""
+  },
+  "docs/architecture.md": {
+    "mtime": 1797157247.2269456,
+    "seen": 1797157258.2239118,
+    "ast_hash": "cff7767f00614ab74d34e156988c9287",
+    "semantic_hash": ""
+  },
+  "docs/decisions.md": {
+    "mtime": 1797157247.2669458,
+    "seen": 1797157258.2239125,
+    "ast_hash": "d8cd3dc2c51a2bd9fe2008c5e9055d19",
+    "semantic_hash": ""
+  },
+  "docs/operations.md": {
+    "mtime": 1797168319.8800845,
+    "seen": 1797168348.5306714,
+    "ast_hash": "762dd4afb1ca6be3e9ddcba15786cef0",
+    "semantic_hash": ""
+  },
+  "TheAmazingTeam_FocusMeter.pdf": {
+    "mtime": 1797154841.2038856,
+    "seen": 1797156228.1825955,
+    "ast_hash": "499da573ab4fd1163b67b39744f7ba2c",
+    "semantic_hash": ""
+  },
+  "images/aggressive-and-offensive-language-detection.png": {
+    "mtime": 1797154841.230886,
+    "seen": 1797156228.1825979,
+    "ast_hash": "3f77cb7bf0a1916fdd7372ffb35130fc",
+    "semantic_hash": ""
+  },
+  "images/attention-monitoring.png": {
+    "mtime": 1797154841.231886,
+    "seen": 1797156228.1825986,
+    "ast_hash": "23d90d08d761584b33a7b246cd8a6573",
+    "semantic_hash": ""
+  },
+  "images/bert.png": {
+    "mtime": 1797154841.231886,
+    "seen": 1797156228.1826003,
+    "ast_hash": "d7fd72bdf337fa2d7b6edc9fe7411e66",
+    "semantic_hash": ""
+  },
+  "images/drowsiness-detection.png": {
+    "mtime": 1797154841.2328858,
+    "seen": 1797156228.182601,
+    "ast_hash": "cb17936950275b0073c146ac38aaca9b",
+    "semantic_hash": ""
+  },
+  "images/emotion-detection-image-1.png": {
+    "mtime": 1797154841.2328858,
+    "seen": 1797156228.182602,
+    "ast_hash": "d47ecba163c283b3c3bd021f685a6c49",
+    "semantic_hash": ""
+  },
+  "images/emotion-detection-image-2.png": {
+    "mtime": 1797154841.233886,
+    "seen": 1797156228.1826031,
+    "ast_hash": "17e8e8d989122f5a7cab1c9ac49907ff",
+    "semantic_hash": ""
+  },
+  "images/emotion-detection-image-3.png": {
+    "mtime": 1797154841.233886,
+    "seen": 1797156228.1826038,
+    "ast_hash": "a6d02d7a5038edb5657b5bb9b117961b",
+    "semantic_hash": ""
+  },
+  "images/flowchart.png": {
+    "mtime": 1797154841.234886,
+    "seen": 1797156228.1826048,
+    "ast_hash": "a8f8abe233bbb62ecfde92e1a687a01a",
+    "semantic_hash": ""
+  },
+  "images/headpose-detection.png": {
+    "mtime": 1797154841.234886,
+    "seen": 1797156228.1826057,
+    "ast_hash": "1d1c7056acf582a5357bfa310fed8b5b",
+    "semantic_hash": ""
+  },
+  "images/landmark-detection-image-1.png": {
+    "mtime": 1797154841.2358859,
+    "seen": 1797156228.1826067,
+    "ast_hash": "a9f82617941f1ccfd4c14dc14968499d",
+    "semantic_hash": ""
+  },
+  "images/landmark-detection-image-2.png": {
+    "mtime": 1797154841.2358859,
+    "seen": 1797156228.1826077,
+    "ast_hash": "534abd48c373368d4bb1b46426dd781d",
+    "semantic_hash": ""
+  },
+  "images/vocal-emotion-detection.png": {
+    "mtime": 1797154841.2358859,
+    "seen": 1797156228.1826086,
+    "ast_hash": "d132e4c329e06870b8bdbcf45638e5ba",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1797168319.811084,
+    "seen": 1797168348.5306597,
+    "ast_hash": "11240a499142dfc781f78ea97ebe5437",
+    "semantic_hash": ""
+  },
+  "apps/web/app.py": {
+    "mtime": 1797166138.6042898,
+    "seen": 1797166363.2973537,
+    "ast_hash": "6b51b508415652ff1563199861d12bfa",
+    "semantic_hash": ""
+  },
+  "configs/default.yaml": {
+    "mtime": 1797165821.4914825,
+    "seen": 1797165874.282227,
+    "ast_hash": "201c4f70bb1cf5bed274661d9f1eb59d",
+    "semantic_hash": ""
+  },
+  "pyproject.toml": {
+    "mtime": 1797168334.4101865,
+    "seen": 1797168348.5306053,
+    "ast_hash": "eca4420e2b0a6fe77d31024a2592a5d1",
+    "semantic_hash": ""
+  },
+  "scripts/train_vocal_emotion.py": {
+    "mtime": 1797161836.617236,
+    "seen": 1797164222.1509032,
+    "ast_hash": "97709e8c5b08101ea70db87ff5477881",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/__init__.py": {
+    "mtime": 1797157163.3924742,
+    "seen": 1797157258.2238812,
+    "ast_hash": "6d281bf37307fda4cfb176437d70fd75",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/cli.py": {
+    "mtime": 1797168344.529259,
+    "seen": 1797168348.5306168,
+    "ast_hash": "6cbf8206cb3ea0be7a1874888c3bc820",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/config.py": {
+    "mtime": 1797165821.5304825,
+    "seen": 1797165874.2822359,
+    "ast_hash": "a65cec42e559e78221559797219cf61a",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/__init__.py": {
+    "mtime": 1797156958.3023567,
+    "seen": 1797157258.223884,
+    "ast_hash": "48310ea4a0f620bef236d64356837fc7",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/base.py": {
+    "mtime": 1797156958.2683566,
+    "seen": 1797157258.2238848,
+    "ast_hash": "60b440fb571c9fcce98509a80ce3b2c6",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/drowsiness.py": {
+    "mtime": 1797166491.4294748,
+    "seen": 1797168348.5306232,
+    "ast_hash": "c6a2c11a7976393f269950c7ca666ce4",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/facial_emotion.py": {
+    "mtime": 1797164159.236183,
+    "seen": 1797164222.1509142,
+    "ast_hash": "3ad7f92501fab9ddabd87957ee790d02",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/headpose.py": {
+    "mtime": 1797166491.5084758,
+    "seen": 1797168348.5306263,
+    "ast_hash": "201cd72418351cfbe373fdf9a3270d82",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/headpose_net.py": {
+    "mtime": 1797165855.9425468,
+    "seen": 1797165874.2822425,
+    "ast_hash": "3f06539eb75999b31c8a8d7745804175",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/offensive_language.py": {
+    "mtime": 1797165856.0895472,
+    "seen": 1797165874.2822433,
+    "ast_hash": "8d5880650e6bee6275f04a2749cb0c95",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/speech_to_text.py": {
+    "mtime": 1797157882.3596754,
+    "seen": 1797157991.8815558,
+    "ast_hash": "f67530d460527829cda72bcc79a689b2",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/detectors/vocal_emotion.py": {
+    "mtime": 1797161836.5882351,
+    "seen": 1797164222.1509194,
+    "ast_hash": "d2ee0a0452a200a80d34deac9a637a4c",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/pipeline/__init__.py": {
+    "mtime": 1797157091.3610752,
+    "seen": 1797157258.2238927,
+    "ast_hash": "69a4e2c6d5ef4756c1571554285b0e74",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/pipeline/aggregator.py": {
+    "mtime": 1797157905.3598137,
+    "seen": 1797157991.8815584,
+    "ast_hash": "7e374b69716b8576375e1442e5c29452",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/pipeline/audio.py": {
+    "mtime": 1797157904.3608077,
+    "seen": 1797157991.8815594,
+    "ast_hash": "94af8cec4d0e247672168a43ad1bc788",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/pipeline/visual.py": {
+    "mtime": 1797165856.1395473,
+    "seen": 1797165874.2822502,
+    "ast_hash": "1663eda8cba5bde503e8ce0a4b856119",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/schemas.py": {
+    "mtime": 1797157913.3608618,
+    "seen": 1797157991.881561,
+    "ast_hash": "7ca8aae02552ba42c5005ac6243025c8",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/utils/__init__.py": {
+    "mtime": 1797156958.3173568,
+    "seen": 1797157258.2238977,
+    "ast_hash": "ce4e38d072517d0fa2642698651abb39",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/utils/paths.py": {
+    "mtime": 1797157902.3597956,
+    "seen": 1797157991.8815637,
+    "ast_hash": "64accc100843479e683556060d4afe68",
+    "semantic_hash": ""
+  },
+  "src/focus_meter/utils/visualization.py": {
+    "mtime": 1797166355.3306737,
+    "seen": 1797166363.2974255,
+    "ast_hash": "997b1adc00f3cd78598f87eadf55a51e",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_aggregator.py": {
+    "mtime": 1797157935.3599944,
+    "seen": 1797157991.8815653,
+    "ast_hash": "77ff10f0830e79d3f780e0015d0d6db8",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_config_and_schemas.py": {
+    "mtime": 1797157936.3600004,
+    "seen": 1797157991.881568,
+    "ast_hash": "fd4cacc1ad6eb8c8c8efd035e29c079e",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_detectors_math.py": {
+    "mtime": 1797157950.3600848,
+    "seen": 1797157991.881569,
+    "ast_hash": "17e69048138cc5bb33edd3581508f188",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_pipelines.py": {
+    "mtime": 1797157938.3600123,
+    "seen": 1797157991.8815699,
+    "ast_hash": "7ff59e20f1456b96a7ae2c86918e3b33",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/sample.png": {
+    "mtime": 1797154841.245886,
+    "seen": 1797157258.2239335,
+    "ast_hash": "7bd37dbce20ba17e9a52fb617d0dc357",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/sample3.jpg": {
+    "mtime": 1797154841.2470138,
+    "seen": 1797157258.2239342,
+    "ast_hash": "6ed1171726a59570c2e392561a7059f1",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/sample.wav": {
+    "mtime": 1797154841.2470138,
+    "seen": 1797157258.2239351,
+    "ast_hash": "880ae6a06b809441b366a04d94cc6526",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_cli.py": {
+    "mtime": 1797165070.4462802,
+    "seen": 1797165109.4164865,
+    "ast_hash": "da59444bd245dc07b6e3eb71deb083b0",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_visualization.py": {
+    "mtime": 1797165070.4092796,
+    "seen": 1797165109.4164903,
+    "ast_hash": "b6f35c03f88cc6114e9e2123b75e2129",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_web_helpers.py": {
+    "mtime": 1797157908.3598318,
+    "seen": 1797157991.8815718,
+    "ast_hash": "514ec198131f5e69aac26345e7301a04",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/sample.mp4": {
+    "mtime": 1797157416.0629141,
+    "seen": 1797157991.8815947,
+    "ast_hash": "6101ac5e7fc10e5e67e7e6a99c09f46b",
+    "semantic_hash": ""
+  },
+  "tests/fixtures/head-pose-face-detection-female.mp4": {
+    "mtime": 1797158246.908881,
+    "seen": 1797164222.150965,
+    "ast_hash": "c531d9763e5b0a0be5c4a646bbae62e4",
+    "semantic_hash": ""
+  },
+  "apps/__init__.py": {
+    "mtime": 1797168334.476187,
+    "seen": 1797168348.5305784,
+    "ast_hash": "6f4adabf045498bdf967b890855c15ef",
+    "semantic_hash": ""
+  },
+  "apps/api/__init__.py": {
+    "mtime": 1797168260.0036929,
+    "seen": 1797168348.5305843,
+    "ast_hash": "31675c154eb53803fb151e241439f00c",
+    "semantic_hash": ""
+  },
+  "apps/api/server.py": {
+    "mtime": 1797168259.9366925,
+    "seen": 1797168348.5305882,
+    "ast_hash": "5a912ca74389b14ed55fdcd6c290edf9",
+    "semantic_hash": ""
+  },
+  "apps/chrome-extension/content.js": {
+    "mtime": 1797168304.5509799,
+    "seen": 1797168348.5305908,
+    "ast_hash": "44de3c373d5b8a156bea4d8add6ab442",
+    "semantic_hash": ""
+  },
+  "apps/chrome-extension/manifest.json": {
+    "mtime": 1797168304.3779786,
+    "seen": 1797168348.5305922,
+    "ast_hash": "931be53933fa3b40d7a858fd4e2c5fe5",
+    "semantic_hash": ""
+  },
+  "apps/chrome-extension/overlay.css": {
+    "mtime": 1797168304.443979,
+    "seen": 1797168348.5305939,
+    "ast_hash": "e4547ce8a68cc621277b451c41229db6",
+    "semantic_hash": ""
+  },
+  "apps/chrome-extension/popup.js": {
+    "mtime": 1797168304.723981,
+    "seen": 1797168348.530595,
+    "ast_hash": "43b93d2a881b0f065a1918fde0dbcc1e",
+    "semantic_hash": ""
+  },
+  "tests/unit/test_api.py": {
+    "mtime": 1797168344.925262,
+    "seen": 1797168348.5306485,
+    "ast_hash": "07685a8f3a28f0b9558b52b77dd3474e",
+    "semantic_hash": ""
+  },
+  "apps/chrome-extension/README.md": {
+    "mtime": 1797168304.7939816,
+    "seen": 1797168348.5306644,
+    "ast_hash": "4bfd9e032395644f2e7c417d1dd5fd7a",
+    "semantic_hash": ""
+  },
+  "apps/chrome-extension/popup.html": {
+    "mtime": 1797168304.6109803,
+    "seen": 1797168348.5306664,
+    "ast_hash": "18050deec2b4c5d94a3569ae28727764",
+    "semantic_hash": ""
+  }
+}
