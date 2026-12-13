@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Meter for Google Meet",
+  "version": "0.2.1",
+  "description": "Live attentiveness score and attention-over-time graph on Google Meet powered by your local Focus Meter backend.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://meet.google.com/*",
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Focus Meter"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["content.js"],
+      "css": ["overlay.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

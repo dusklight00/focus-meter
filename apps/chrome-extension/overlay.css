@@ -1,0 +1,130 @@
+#focus-meter-hud {
+  position: fixed;
+  bottom: 84px;
+  left: 18px;
+  z-index: 2147483640;
+  width: 268px;
+  background: rgba(18, 22, 30, 0.9);
+  backdrop-filter: blur(10px);
+  color: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+  user-select: none;
+  overflow: hidden;
+}
+
+#focus-meter-hud.fm-minimized .fm-body {
+  display: none;
+}
+
+.fm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: rgba(30, 41, 59, 0.85);
+  cursor: move;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.fm-title-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.fm-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #94a3b8;
+  flex-shrink: 0;
+}
+
+.fm-dot.connected { background: #22c55e; }
+.fm-dot.paused { background: #f59e0b; }
+.fm-dot.offline { background: #ef4444; }
+
+.fm-header-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.fm-btn {
+  border: none;
+  background: rgba(148, 163, 184, 0.16);
+  color: #e2e8f0;
+  border-radius: 6px;
+  font-size: 11px;
+  padding: 3px 7px;
+  cursor: pointer;
+}
+
+.fm-btn:hover {
+  background: rgba(148, 163, 184, 0.3);
+}
+
+.fm-body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fm-score-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.fm-score-value {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.fm-status-text {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.fm-signals {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.fm-pill {
+  background: rgba(30, 41, 59, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 7px;
+  padding: 4px 6px;
+  text-align: center;
+}
+
+.fm-pill-label {
+  display: block;
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+.fm-pill-val {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+#fm-sparkline {
+  width: 100%;
+  height: 68px;
+  background: rgba(15, 23, 42, 0.85);
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  display: block;
+}

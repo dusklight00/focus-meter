@@ -1,0 +1,73 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "focus-meter"
+version = "0.2.0"
+description = "Multimodal student attentiveness estimator combining visual and audio focus signals."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26.0",
+    "pydantic>=2.7.0",
+    "pyyaml>=6.0.1",
+]
+
+[project.optional-dependencies]
+visual = [
+    "opencv-python>=4.9.0",
+    "mediapipe>=0.10.0",
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "pillow>=10.0.0",
+    "fer>=22.5.1",
+    "mtcnn>=0.1.1",
+    "setuptools<81",
+]
+audio = [
+    "SpeechRecognition>=3.10.0",
+    "transformers>=4.40.0",
+    "torch>=2.1.0",
+    "scipy>=1.11.0",
+    "librosa>=0.10.1",
+    "scikit-learn>=1.4.0",
+    "tensorflow>=2.15.0",
+]
+ui = [
+    "streamlit>=1.40.0",
+    "audio-recorder-streamlit>=0.0.8",
+    "opencv-python>=4.9.0",
+]
+api = [
+    "starlette>=0.40.0",
+    "uvicorn>=0.30.0",
+    "websockets>=13.0",
+    "opencv-python>=4.9.0",
+]
+dev = [
+    "pytest>=8.2.0",
+    "ruff>=0.6.0",
+]
+all = [
+    "focus-meter[visual,audio,ui,api,dev]",
+]
+
+[project.scripts]
+focus-meter = "focus_meter.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/focus_meter"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests", "apps", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

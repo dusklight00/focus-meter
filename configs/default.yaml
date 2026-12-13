@@ -1,0 +1,55 @@
+# Default configuration for Focus Meter
+
+aggregator:
+  window_seconds: 30.0
+  visual_weight: 0.5
+  audio_weight: 0.5
+
+visual:
+  drowsiness_weight: 0.3333
+  headpose_weight: 0.3333
+  emotion_weight: 0.3334
+
+  drowsiness:
+    ear_threshold: 0.20
+    yar_threshold: 0.40
+    min_detection_confidence: 0.6
+    min_tracking_confidence: 0.6
+    model_path: "models/drowsiness/face_landmarker.task"
+
+  headpose:
+    max_deviation_degrees: 25.0
+    cascade_path: "models/headpose/lbpcascade_frontalface_improved.xml"
+    weights_path: "models/headpose/model-b66.pkl"
+    face_landmarker_path: "models/drowsiness/face_landmarker.task"
+    device: "auto"
+
+  emotion:
+    mtcnn: true
+    focused_emotions:
+      - neutral
+      - sad
+      - fear
+
+audio:
+  offensive_weight: 0.5
+  vocal_emotion_weight: 0.5
+
+  offensive:
+    model_name: "cardiffnlp/twitter-roberta-base-offensive"
+    mapping_url: "https://raw.githubusercontent.com/cardiffnlp/tweeteval/main/datasets/offensive/mapping.txt"
+    fetch_remote_mapping: false
+    device: "auto"
+
+  vocal_emotion:
+    model_path: "models/vocal_emotion/model.h5"
+    encoder_path: "models/vocal_emotion/encoder.pkl"
+    max_pad_length: 216
+    sample_rate: 44100
+    duration_seconds: 2.5
+    offset_seconds: 0.5
+    n_mfcc: 13
+    focused_emotions:
+      - neutral
+      - sad
+      - fearful
